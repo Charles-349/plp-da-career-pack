@@ -5,8 +5,7 @@ Welcome to my Junior Data Analyst Career Pack. This repository showcases my tech
 
 ## About Me
 
-I am a Computer Science graduate from Maseno University with a Bachelor of Science in Computer Science, completed in May 2024.
-
+I am a Computer Science graduate from Maseno University with a Bachelor of Science in Computer Science.
 I have practical experience in software development, IT support, quality engineering, and data analysis. I enjoy working with data to identify patterns, solve problems, generate insights, and support informed business decisions.
 
 I am particularly interested in fintech analytics, customer behaviour, business intelligence, and data-driven decision-making.
