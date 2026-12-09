@@ -82,7 +82,7 @@ Graduated: May 2024
 - **GitHub Profile:** [Charles-349](https://github.com/Charles-349)
 - **Capstone Repository:** [PesaPap Fintech Analysis](https://github.com/Charles-349/plp-capstone-b-charles-david)
 - **LinkedIn Profile:** [Charles Wamahiu](https://www.linkedin.com/in/charles-wamahiu-1a6b06389/)
-- **LinkedIn Capstone Post:** To be added.
+- **LinkedIn Capstone Post:** [View my PesaPap Capstone Post](https://www.linkedin.com/feed/update/urn:li:activity:7536350872486719488/)
 
 ## Career Objective
 
